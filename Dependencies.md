@@ -1,39 +1,40 @@
 ## `source .zshrc` installs the following packages in `~/.local/share/sixelrice`
 
-| apt/pacman Dependencies                                                             | Description                                       |
-| :---------------------------------------------------------------------------------- | :------------------------------------------------ |
-| [bat](https://github.com/sharkdp/bat)                                               | pager with syntax highlighting                    |
-| curl                                                                                | to download dependencies                          |
-| file                                                                                | to detect file type and preview it in lf          |
-| [fzf](https://github.com/junegunn/fzf)                                              | fuzzy finder                                      |
-| [fzf-tab](https://github.com/Aloxaf/fzf-tab)                                        | zsh completion selection menu with fzf            |
-| ghostscript                                                                         | required by mpv-pdf                               |
-| git                                                                                 | to download neovim plugins                        |
-| gcc/g++                                                                             | to compile neovim treesitter                      |
-| [imagemagick](https://github.com/ImageMagick/ImageMagick)                           | for screenshots and pdf-to-image                  |
-| [lazygit](https://github.com/jesseduffield/lazygit)                                 | git UI in the terminal                            |
-| less                                                                                | a pager required by bat                           |
-| [lf](https://github.com/gokcehan/lf)                                                | terminal file manager                             |
-| libarchive-tools                                                                    | provides `bsdtar` to extract zip                  |
-| libglib2.0-bin                                                                      | provides `gio open` to open file with default GUI |
-| [libsixel](https://github.com/saitoha/libsixel)                                     | to show graphics in the terminal                  |
-| locales                                                                             | locales for zsh-autosuggestions                   |
-| make                                                                                | to compile neovim treesitter                      |
-| [mpv](https://github.com/mpv-player/mpv)                                            | multimedia player                                 |
-| [mpv-pdf](https://github.com/jgreco/mpv-pdf)                                        | pdf support for mpv                               |
-| [mpv-gallery-view](https://github.com/occivink/mpv-gallery-view)                    | gallery view like sxiv                            |
-| [neovim](https://github.com/neovim/neovim)                                          | text editor (neovim version 0.9 required)         |
-| pipewire-pulse                                                                      | for audio                                         |
-| poppler                                                                             | required by mpv-pdf                               |
-| [ripgrep](https://github.com/BurntSushi/ripgrep)                                    | search text in files                              |
-| [starship](https://github.com/starship/starship/)                                   | shell prompt                                      |
-| sudo                                                                                | to initialize nix-daemon if installed in docker   |
-| xclip                                                                               | to copy/paste                                     |
-| zsh                                                                                 | shell                                             |
-| [zellij](https://github.com/zellij-org/zellij)                                      | terminal multiplexer                              |
-| [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)             | zsh suggestions                                   |
-| [zsh-fast-syntax-highlighting](https://github.com/zdharma/fast-syntax-highlighting) | zsh syntax highlighting                           |
-| [zsh-vi-mode](https://github.com/jeffreytse/zsh-vi-mode)                            | zsh vi-mode with cursor shape for vim-modes       |
+| apt/pacman Dependencies                                   | Description                                       |
+| :-------------------------------------------------------- | :------------------------------------------------ |
+| [bat](https://github.com/sharkdp/bat)                     | pager with syntax highlighting                    |
+| curl                                                      | to install pixi                                   |
+| [eza](https://github.com/eza-community/eza)               | `ls` with icons                                   |
+| file                                                      | to detect file type and preview it in lf          |
+| [fzf](https://github.com/junegunn/fzf)                    | fuzzy finder                                      |
+| ghostscript                                               | required by mpv-pdf                               |
+| git                                                       | to download neovim plugins                        |
+| gcc                                                       | to compile neovim treesitter                      |
+| [imagemagick](https://github.com/ImageMagick/ImageMagick) | for screenshots and pdf-to-image                  |
+| [lazygit](https://github.com/jesseduffield/lazygit)       | git UI in the terminal                            |
+| less                                                      | a pager required by bat                           |
+| [lf](https://github.com/gokcehan/lf)                      | terminal file manager                             |
+| libglib2.0-bin                                            | provides `gio open` to open file with default GUI |
+| [libsixel](https://github.com/saitoha/libsixel)           | to show graphics in the terminal                  |
+| [mpv](https://github.com/mpv-player/mpv)                  | multimedia player                                 |
+| [neovim](https://github.com/neovim/neovim)                | text editor (neovim version 0.9 required)         |
+| pipewire-pulse                                            | for audio                                         |
+| pixi                                                      | package manager                                   |
+| poppler                                                   | required by mpv-pdf                               |
+| [ripgrep](https://github.com/BurntSushi/ripgrep)          | search text in files                              |
+| [starship](https://github.com/starship/starship/)         | shell prompt                                      |
+| xclip                                                     | to copy/paste                                     |
+| zsh                                                       | shell                                             |
+| [zellij](https://github.com/zellij-org/zellij)            | terminal multiplexer                              |
+
+## mpv and zsh plugins as git submodules
+
+| git submodules                                                                      | Description             |
+| :---------------------------------------------------------------------------------- | :---------------------- |
+| [mpv-pdf](https://github.com/jgreco/mpv-pdf)                                        | pdf support for mpv     |
+| [mpv-gallery-view](https://github.com/occivink/mpv-gallery-view)                    | gallery view like sxiv  |
+| [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)             | zsh suggestions         |
+| [zsh-fast-syntax-highlighting](https://github.com/zdharma/fast-syntax-highlighting) | zsh syntax highlighting |
 
 ## sixelrice's neovim's configs automatically installs the following extension when you open nvim
 
